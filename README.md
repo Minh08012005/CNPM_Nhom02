@@ -1,4 +1,5 @@
-# CNPM_Nhom02
+Quản lý dự án của nhóm 3
+## Tên dự án  
 Bài tập lớn môn Công nghệ phần mềm - Nhóm 2
 
 ## 🚀Giới thiệu
