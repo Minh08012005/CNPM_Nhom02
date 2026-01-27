@@ -1,4 +1,4 @@
-Quản lý dự án của nhóm 3
+Quản lý dự án - nhóm 3
 ## Tên dự án  
 Bài tập lớn môn Công nghệ phần mềm - Nhóm 2
 
